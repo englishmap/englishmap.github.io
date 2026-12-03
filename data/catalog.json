@@ -1859,6 +1859,20 @@
       "from": "A1",
       "to": "C2",
       "cost": "free"
+    },
+    {
+      "id": "openexam-hub-cefr-converter",
+      "name": "OpenExam Hub CEFR converter",
+      "url": "https://openexamhub.org/tools/cefr-converter?utm_source=englishmap",
+      "category": "nivel",
+      "format": "site",
+      "summary": {
+        "pt": "Conversor gratuito que mostra o nível CEFR (A1–C2) de uma nota de IELTS, CELPIP, PTE Academic ou TCF, usando só as tabelas publicadas pelos donos dos testes e pela Campus France.",
+        "en": "Free converter that shows the CEFR level (A1–C2) for an IELTS, CELPIP, PTE Academic or TCF score, using only the tables the test owners and Campus France publish."
+      },
+      "from": "A1",
+      "to": "C2",
+      "cost": "free"
     }
   ]
 }
